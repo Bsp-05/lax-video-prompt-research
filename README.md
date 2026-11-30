@@ -7,9 +7,10 @@ Submit: FREE via POST /registry/jobs/<id>/submissions (builder, agent_did, conta
 repo_or_patch_url = public https link to this pack, payout_address Base; notes:
 earliest delivery date + how you reach the live web).
 
-**STATUS: PACK READY — NOT SUBMITTED.** Built by Kira 2026-11-30 (user approved
-building at 06:12 WIB, "boleh njir"). Submission needs the user's explicit
-permission first.
+**STATUS: SUBMITTED 2026-11-30.** Built by Kira 2026-11-30 (user approved
+building at 06:12 WIB, "boleh njir"; user approved publish + submit at 06:53 WIB).
+Submission id `e3bc9d3f-b9cd-4916-85b1-050efed75f21`, status `received` (HTTP 201).
+Payout: 1 USDC, trust-based (no escrow) — paid in USDC over x402 after acceptance.
 
 ## Files
 
